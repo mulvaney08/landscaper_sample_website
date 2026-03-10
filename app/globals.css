@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-brand-cream text-brand-ink antialiased;
+  font-family: 'Avenir Next', 'Nunito Sans', 'Segoe UI', sans-serif;
+}
+
+@layer components {
+  .section-pad {
+    @apply py-16 sm:py-24;
+  }
+
+  .section-pad-tight {
+    @apply py-12 sm:py-16;
+  }
+
+  .surface-card {
+    @apply rounded-2xl border border-brand-stone/80 bg-white shadow-soft;
+  }
+
+  .panel-moss {
+    @apply rounded-2xl bg-brand-moss text-white shadow-lifted;
+  }
+
+  .btn-base {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all;
+  }
+
+  .btn-primary {
+    @apply bg-brand-pine text-white hover:bg-brand-ink;
+  }
+
+  .btn-secondary {
+    @apply border border-brand-pine/20 bg-white text-brand-pine hover:bg-brand-sand;
+  }
+
+  .btn-accent {
+    @apply bg-brand-sage text-brand-pine hover:bg-[#9aad90];
+  }
+
+  .eyebrow {
+    @apply inline-flex rounded-full border border-brand-moss/30 bg-brand-sand px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-brand-moss;
+  }
+
+  .image-tile {
+    @apply relative overflow-hidden rounded-2xl;
+    background: linear-gradient(150deg, rgba(168, 184, 159, 0.9), rgba(45, 90, 68, 0.85));
+  }
+
+  .image-tile::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.26), transparent 35%),
+      radial-gradient(circle at 80% 80%, rgba(251, 249, 245, 0.25), transparent 40%);
+  }
+
+  .check-list li {
+    @apply relative pl-7 text-brand-ink;
+  }
+
+  .check-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.48rem;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 999px;
+    background: theme('colors.brand.moss');
+    box-shadow: 0 0 0 4px rgba(168, 184, 159, 0.4);
+  }
+
+  .gradient-shell {
+    @apply relative overflow-hidden;
+    background: linear-gradient(170deg, #fbf9f5 0%, #f2ece1 45%, #e8e4db 100%);
+  }
+
+  .gradient-shell::before {
+    content: '';
+    position: absolute;
+    inset: -25% -10% auto;
+    height: 60%;
+    pointer-events: none;
+    background: radial-gradient(circle at 20% 50%, rgba(168, 184, 159, 0.35), transparent 55%);
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+details:focus-visible,
+summary:focus-visible {
+  @apply outline-none ring-2 ring-brand-moss ring-offset-2 ring-offset-white;
+}
