@@ -20,8 +20,8 @@ export function SectionHeading({ eyebrow, title, description, centered = false, 
           {eyebrow}
         </p>
       ) : null}
-      <HeadingTag className={`mt-4 text-3xl font-semibold leading-tight sm:text-4xl lg:text-[2.7rem] ${titleClass}`}>{title}</HeadingTag>
-      {description ? <p className={`mt-4 text-lg leading-relaxed ${descriptionClass}`}>{description}</p> : null}
+      <HeadingTag className={`display-type mt-4 break-words text-4xl font-semibold leading-tight sm:text-5xl lg:text-[3.15rem] ${titleClass}`}>{title}</HeadingTag>
+      {description ? <p className={`mt-4 break-words text-lg leading-relaxed ${descriptionClass}`}>{description}</p> : null}
     </header>
   );
 }

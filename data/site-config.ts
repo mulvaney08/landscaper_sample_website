@@ -347,15 +347,15 @@ export const siteConfig = {
     ctaLabels: {
       requestQuote: 'Request a Landscape Quote',
       getQuote: 'Get My Quote',
-      getFastQuote: 'Request a Fast Quote',
-      callNow: 'Call Greenline',
-      emergencyCallNow: 'Call for Priority Advice',
+      getFastQuote: 'Request a Consultation Quote',
+      callNow: 'Call the Greenline Team',
+      emergencyCallNow: 'Call for Garden Advice',
       emailUs: 'Email the Team',
       viewAllServices: 'Explore All Services',
       viewAllTestimonials: 'Read all testimonials',
       getInTouch: 'Start Your Project',
       startQuoteRequest: 'Start Your Quote Request',
-      callForAdvice: 'Call for Project Advice',
+      callForAdvice: 'Call for Design Advice',
       readTestimonials: 'Read Testimonials'
     },
     seoMetadata: {
@@ -569,7 +569,7 @@ export const siteConfig = {
         'This page uses sample/demo testimonials presented as project narratives: what the client wanted and what was delivered.',
       demoBanner: 'Demo note: all testimonials on this page are sample content created for portfolio use.',
       outcomesTitle: 'Common Transformation Outcomes',
-      urgentHelpTitle: 'Thinking about your own project?',
+      urgentHelpTitle: 'Thinking about your own garden project?',
       urgentHelpDescription:
         'Speak with Greenline Landscapes about your garden goals and we will recommend practical next steps.',
       ctaBandTitle: 'Want your own before-and-after result?',
@@ -579,10 +579,10 @@ export const siteConfig = {
       pageTitle: 'Request your landscaping quote and start planning your garden upgrade',
       pageDescription:
         'Use the form to share your project goals, preferred services, and location. For quick advice, call our team directly.',
-      emergencyLabel: 'Priority Project Advice Line (Demo)',
+      emergencyLabel: 'Garden Project Consultation Line (Demo)',
       emergencyDescription:
-        'Need fast direction on garden design, patio options, or transformation scope? Call and we will guide your next step.',
-      callCardDescription: 'Fastest way to discuss project fit and timescales.',
+        'Looking for design guidance on garden layout, patio materials, or transformation scope? Call and we will guide your next step.',
+      callCardDescription: 'A direct way to discuss project fit, style direction, and timescales.',
       hoursNote: 'Weekend consultations are available by prior arrangement.',
       flowTitle: 'What happens after you enquire?',
       demoCardTitle: 'Demo Contact Note',
@@ -591,7 +591,7 @@ export const siteConfig = {
       faqTitle: 'Contacting Greenline Landscapes: FAQ',
       faqDescription: 'Quick answers before submitting your project enquiry.',
       ctaBandTitle: 'Ready to improve your outdoor space this season?',
-      ctaBandText: 'Call now for project advice or send your quote request and we will follow up quickly.'
+      ctaBandText: 'Call for design guidance or send your quote request and we will follow up quickly.'
     }
   }
 };

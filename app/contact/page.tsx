@@ -62,7 +62,7 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      <section className="section-pad-tight bg-white">
+      <section className="soft-transition section-pad-tight bg-white">
         <Container className="grid gap-8 xl:grid-cols-[1.12fr_0.88fr]">
           <div>
             <ContactForm />
@@ -71,7 +71,7 @@ export default function ContactPage() {
           <aside className="space-y-4">
             <div className="surface-card p-6">
               <h2 className="text-xl font-semibold text-brand-pine">Call Us</h2>
-              <a href={businessProfile.phoneHref} className="mt-2 inline-block text-lg font-semibold text-brand-moss hover:text-brand-pine hover:underline">
+              <a href={businessProfile.phoneHref} className="mt-2 inline-block break-words text-lg font-semibold text-brand-moss hover:text-brand-pine hover:underline">
                 {businessProfile.phoneDisplay}
               </a>
               <p className="mt-2 text-sm text-brand-ink/80">{pageContent.contact.callCardDescription}</p>
@@ -96,9 +96,9 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      <section className="section-pad-tight bg-brand-cream">
+      <section className="soft-transition section-pad-tight bg-brand-cream">
         <Container className="grid gap-5 lg:grid-cols-[1.05fr_0.95fr]">
-          <article className="surface-card p-6 sm:p-7">
+          <article className="surface-card h-full p-6 sm:p-7">
             <h2 className="text-xl font-semibold text-brand-pine">{pageContent.contact.flowTitle}</h2>
             <ol className="mt-4 space-y-2">
               {contactFlowSteps.map((step, index) => (
@@ -112,12 +112,12 @@ export default function ContactPage() {
             </ol>
           </article>
 
-          <article className="surface-card p-6 sm:p-7">
+          <article className="surface-card h-full p-6 sm:p-7">
             <h2 className="text-xl font-semibold text-brand-pine">{pageContent.contact.demoCardTitle}</h2>
             <p className="mt-3 text-sm text-brand-ink/80">{pageContent.contact.demoCardBody}</p>
             <p className="mt-4 text-sm text-brand-ink/75">
               Prefer email?{' '}
-              <a href={`mailto:${businessProfile.email}`} className="font-semibold text-brand-moss hover:text-brand-pine hover:underline">
+              <a href={`mailto:${businessProfile.email}`} className="break-all font-semibold text-brand-moss hover:text-brand-pine hover:underline">
                 {businessProfile.email}
               </a>
             </p>
@@ -125,7 +125,7 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      <section className="section-pad-tight bg-white">
+      <section className="soft-transition section-pad-tight bg-white">
         <Container>
           <MapPlaceholder />
         </Container>

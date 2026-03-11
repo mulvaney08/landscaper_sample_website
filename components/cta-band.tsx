@@ -22,8 +22,8 @@ export function CTABand({ title, text }: CTABandProps) {
               <p className="inline-flex rounded-full border border-white/25 px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-brand-sage">
                 Start Your Garden Project
               </p>
-              <h2 className="mt-3 text-2xl font-semibold sm:text-3xl">{title}</h2>
-              <p className="mt-3 max-w-2xl text-white/85">{text}</p>
+              <h2 className="display-type mt-3 break-words text-3xl font-semibold sm:text-4xl">{title}</h2>
+              <p className="mt-3 max-w-2xl break-words text-white/85">{text}</p>
             </div>
             <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
               <CTAButton href="/contact" className="w-full bg-white text-brand-pine hover:bg-brand-sand sm:w-auto">

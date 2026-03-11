@@ -13,23 +13,23 @@ body {
 
 @layer components {
   .section-pad {
-    @apply py-16 sm:py-24;
+    @apply py-20 sm:py-28;
   }
 
   .section-pad-tight {
-    @apply py-12 sm:py-16;
+    @apply py-16 sm:py-20;
   }
 
   .surface-card {
-    @apply rounded-2xl border border-brand-stone/80 bg-white shadow-soft;
+    @apply min-w-0 break-words rounded-2xl border border-brand-stone/80 bg-white shadow-soft;
   }
 
   .panel-moss {
-    @apply rounded-2xl bg-brand-moss text-white shadow-lifted;
+    @apply min-w-0 break-words rounded-2xl bg-brand-moss text-white shadow-lifted;
   }
 
   .btn-base {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all;
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-center text-sm font-semibold whitespace-normal transition-all;
   }
 
   .btn-primary {
@@ -46,6 +46,13 @@ body {
 
   .eyebrow {
     @apply inline-flex rounded-full border border-brand-moss/30 bg-brand-sand px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-brand-moss;
+  }
+
+  .display-type {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
   }
 
   .image-tile {
@@ -90,6 +97,20 @@ body {
     height: 60%;
     pointer-events: none;
     background: radial-gradient(circle at 20% 50%, rgba(168, 184, 159, 0.35), transparent 55%);
+  }
+
+  .soft-transition {
+    @apply relative;
+  }
+
+  .soft-transition::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(45, 90, 68, 0.24), transparent);
   }
 }
 

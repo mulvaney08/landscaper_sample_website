@@ -95,8 +95,8 @@ export function ContactForm() {
   return (
     <form onSubmit={onSubmit} noValidate className="surface-card p-6 sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-2xl font-semibold text-brand-pine">{businessProfile.ctaLabels.requestQuote}</h2>
-        <p className="rounded-full bg-brand-sand px-3 py-1 text-xs font-semibold text-brand-pine">Dublin project consultations</p>
+        <h2 className="text-2xl font-semibold text-brand-pine break-words">{businessProfile.ctaLabels.requestQuote}</h2>
+        <p className="rounded-full bg-brand-sand px-3 py-1 text-xs font-semibold text-brand-pine break-words">Dublin project consultations</p>
       </div>
 
       <p className="mt-3 text-sm text-brand-ink/80">Share your project goals so our team can propose a clear next step and timeline.</p>
@@ -212,7 +212,7 @@ export function ContactForm() {
       </div>
 
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-xs text-brand-ink/70">Demo flow: submissions stay local and are not sent to a backend service.</p>
+        <p className="text-xs text-brand-ink/70 break-words">Demo flow: submissions stay local and are not sent to a backend service.</p>
         <button type="submit" disabled={isSubmitting} className="btn-base btn-primary w-full disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto">
           {isSubmitting ? 'Submitting...' : businessProfile.ctaLabels.getQuote}
         </button>

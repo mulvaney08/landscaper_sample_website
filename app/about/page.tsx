@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Container } from '@/components/container';
 import { CTABand } from '@/components/cta-band';
@@ -34,7 +35,15 @@ export default function AboutPage() {
           />
 
           <aside className="surface-card overflow-hidden">
-            <div className="image-tile h-44" aria-hidden="true" />
+            <div className="relative h-56">
+              <Image
+                src="/images/curved-lawn-sunset.png"
+                alt="Landscaped garden at sunset with curved lawn and patio lighting"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 40vw"
+              />
+            </div>
             <div className="p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-moss">Company Overview</p>
               <p className="mt-3 text-brand-ink/80">{businessProfile.aboutCopy.overview}</p>
@@ -44,12 +53,12 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section className="section-pad-tight bg-white">
+      <section className="soft-transition section-pad-tight bg-white">
         <Container>
           <SectionHeading eyebrow="Design Philosophy" title="How We Think About Outdoor Transformation" />
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {businessProfile.aboutCopy.values.map((value) => (
-              <article key={value.title} className="surface-card p-6">
+              <article key={value.title} className="surface-card h-full p-6">
                 <h2 className="text-xl font-semibold text-brand-pine">{value.title}</h2>
                 <p className="mt-3 text-sm text-brand-ink/80">{value.text}</p>
               </article>
@@ -58,9 +67,9 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section className="section-pad-tight bg-brand-cream">
+      <section className="soft-transition section-pad-tight bg-brand-cream">
         <Container className="grid gap-5 lg:grid-cols-[1fr_1fr]">
-          <article className="surface-card p-6 sm:p-7">
+          <article className="surface-card h-full p-6 sm:p-7">
             <h2 className="text-2xl font-semibold text-brand-pine">{pageContent.about.standardsTitle}</h2>
             <ul className="check-list mt-5 space-y-2 text-brand-ink/80">
               {businessProfile.aboutCopy.standards.map((item) => (
@@ -69,7 +78,7 @@ export default function AboutPage() {
             </ul>
           </article>
 
-          <article className="surface-card p-6 sm:p-7">
+          <article className="surface-card h-full p-6 sm:p-7">
             <h2 className="text-2xl font-semibold text-brand-pine">{pageContent.about.expectationsTitle}</h2>
             <ul className="check-list mt-5 space-y-2 text-brand-ink/80">
               {businessProfile.aboutCopy.expectations.map((item) => (
@@ -80,7 +89,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section className="section-pad-tight bg-white">
+      <section className="soft-transition section-pad-tight bg-white">
         <Container className="grid gap-6 lg:grid-cols-[1.08fr_0.92fr] lg:items-start">
           <div>
             <SectionHeading eyebrow="Local Dublin Service Area" title={pageContent.about.coverageTitle} description={businessProfile.serviceArea.summary} />
@@ -94,7 +103,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <article className="panel-moss p-6 sm:p-8">
+          <article className="panel-moss h-full p-6 sm:p-8">
             <h2 className="text-2xl font-semibold">Planning your own garden upgrade?</h2>
             <p className="mt-3 text-white/85">
               Explore our landscaping services to compare project pathways, then request a tailored quote for your home.

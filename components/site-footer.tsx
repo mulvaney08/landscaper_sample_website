@@ -23,7 +23,7 @@ export function SiteFooter() {
 
         <div className="text-sm md:text-right">
           <p className="font-semibold text-brand-pine">{businessProfile.phoneDisplay}</p>
-          <p>{businessProfile.email}</p>
+          <p className="break-all">{businessProfile.email}</p>
           <p className="mt-4 text-xs text-brand-ink/60">{pageContent.demoNote}</p>
         </div>
       </Container>
